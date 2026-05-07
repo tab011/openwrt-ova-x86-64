@@ -1,0 +1,61 @@
+# Binary files - too large for git
+*.ova
+*.vmdk
+*.img
+*.img.gz
+*.qcow2
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env.local
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+
+# Git & version control
+.git/
+.gitkeep
+
+# Sensitive files (never commit)
+*.key
+*.pem
+*.p8
+*.pfx
+.env
+.env.local
+.env.*.local
+credentials.json
+secrets.yml
+
+# Build artifacts
+dist/
+build/
+*.o
+*.a
+*.so
+
+# Node (if any web UI)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python (if any scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
